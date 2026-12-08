@@ -1,5 +1,5 @@
 import logoImg from '../../assets/logo.png'
-import logoIconImg from '../../assets/white-background-icon.png'
+import logoIconImg from '../../assets/White-Background-icon.png'
 
 function Logo({ size = 36, variant = 'full', theme = 'default', className = '' }) {
   // Height calculated from size prop
