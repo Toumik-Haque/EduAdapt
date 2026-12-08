@@ -149,17 +149,28 @@ function DashboardLayout({ children }) {
         <div>
           {/* Top Brandmark Row (Standardized 64px height) */}
           <div
-            className="d-flex align-items-center justify-content-between mb-3 pb-2 border-bottom"
-            style={{ height: '64px', minHeight: '64px', borderColor: 'var(--border-hairline)' }}
+            className={`d-flex align-items-center mb-3 pb-2 border-bottom ${
+              collapsed ? 'flex-column justify-content-center gap-2' : 'justify-content-between'
+            }`}
+            style={{ minHeight: '64px', borderColor: 'var(--border-hairline)' }}
           >
-            <Link to="/" className="text-decoration-none overflow-hidden d-flex align-items-center">
-              <Logo size={32} variant={collapsed ? 'icon' : 'full'} />
+            <Link
+              to="/"
+              className="text-decoration-none d-flex align-items-center justify-content-center"
+              title="EduAdapt Home"
+            >
+              {collapsed ? (
+                <Logo size={32} variant="icon" />
+              ) : (
+                <Logo size={28} variant="full" />
+              )}
             </Link>
             <button
               onClick={() => setCollapsed(!collapsed)}
-              className="btn btn-sm btn-light border-0 rounded-2 p-1 text-secondary ms-1 d-flex align-items-center justify-content-center"
-              style={{ width: '32px', height: '32px' }}
-              title={collapsed ? 'Expand menu' : 'Collapse menu'}
+              className="btn btn-sm btn-light border-0 rounded-2 p-1 text-secondary d-flex align-items-center justify-content-center"
+              style={{ width: '30px', height: '30px' }}
+              title={collapsed ? 'Spread menu' : 'Collapse menu'}
+              aria-label={collapsed ? 'Spread menu' : 'Collapse menu'}
             >
               <i className={`bi ${collapsed ? 'bi-layout-sidebar-inset' : 'bi-layout-sidebar'}`}></i>
             </button>

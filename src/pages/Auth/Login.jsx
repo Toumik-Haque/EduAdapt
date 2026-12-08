@@ -2,6 +2,7 @@ import { useState } from 'react'
 import { useNavigate, Link } from 'react-router-dom'
 import { loginUser } from '../../services/authService'
 import { useAuth } from '../../context/AuthContext'
+import Logo from '../../components/Logo/Logo'
 
 function Login() {
   const navigate = useNavigate()
@@ -101,18 +102,18 @@ function Login() {
               <div style={{ position: 'relative', zIndex: 1 }}>
 
                 {/* Brand */}
-                <div className="d-flex align-items-center gap-2 mb-5">
+                <Link to="/" className="d-flex align-items-center gap-2 mb-5 text-decoration-none text-white">
                   <div
-                    className="d-flex align-items-center justify-content-center"
+                    className="d-flex align-items-center justify-content-center p-1 shadow-sm"
                     style={{
-                      width: '40px',
-                      height: '40px',
+                      width: '42px',
+                      height: '42px',
                       borderRadius: '12px',
-                      background: 'rgba(255,255,255,0.16)',
-                      border: '1px solid rgba(255,255,255,0.18)'
+                      background: '#FFFFFF',
+                      border: '1px solid rgba(255,255,255,0.9)'
                     }}
                   >
-                    <i className="bi bi-stars fs-5"></i>
+                    <Logo variant="icon" size={30} />
                   </div>
 
                   <div>
@@ -120,7 +121,8 @@ function Login() {
                       className="fw-bold"
                       style={{
                         fontSize: '1.05rem',
-                        letterSpacing: '-0.3px'
+                        letterSpacing: '-0.3px',
+                        color: '#FFFFFF'
                       }}
                     >
                       EduAdapt
@@ -129,14 +131,15 @@ function Login() {
                     <div
                       style={{
                         fontSize: '0.7rem',
-                        opacity: 0.75,
-                        letterSpacing: '0.8px'
+                        opacity: 0.8,
+                        letterSpacing: '0.8px',
+                        color: 'rgba(255,255,255,0.85)'
                       }}
                     >
                       ADAPTIVE EDUCATION
                     </div>
                   </div>
-                </div>
+                </Link>
 
                 {/* Main message */}
                 <div style={{ maxWidth: '390px' }}>
@@ -257,6 +260,31 @@ function Login() {
               className="w-100 bg-white"
             >
               <div className="p-4 p-lg-4 p-xl-5">
+
+                {/* Mobile Brand */}
+                <div className="d-lg-none mb-4 pb-2 border-bottom">
+                  <Link to="/" className="d-flex align-items-center gap-2 text-decoration-none">
+                    <div
+                      className="d-flex align-items-center justify-content-center p-1 rounded-3 shadow-sm"
+                      style={{
+                        width: '38px',
+                        height: '38px',
+                        background: '#FFFFFF',
+                        border: '1px solid #E4E4E7'
+                      }}
+                    >
+                      <Logo variant="icon" size={28} />
+                    </div>
+                    <div>
+                      <div className="fw-bold" style={{ color: '#18181B', fontSize: '1rem', letterSpacing: '-0.3px' }}>
+                        EduAdapt
+                      </div>
+                      <div style={{ color: '#7C3AED', fontSize: '0.66rem', letterSpacing: '0.7px', fontWeight: 600 }}>
+                        ADAPTIVE EDUCATION
+                      </div>
+                    </div>
+                  </Link>
+                </div>
 
                 {/* Header */}
                 <div className="mb-4">

@@ -1,6 +1,7 @@
 import { API_BASE_URL } from '../../config/api'
 import { useEffect, useState } from 'react'
 import { Link, useNavigate } from 'react-router-dom'
+import Logo from '../../components/Logo/Logo'
 
 function ForgotPassword() {
   const navigate = useNavigate()
@@ -177,25 +178,24 @@ function ForgotPassword() {
 
   return (
     <main
-      className="d-flex align-items-center py-5 py-lg-5"
+      className="d-flex align-items-center justify-content-center py-4"
       style={{
-        background: '#F8F7FC'
+        minHeight: 'calc(100vh - 64px)',
+        background: 'linear-gradient(180deg, #F8FAFC 0%, #EEF2F6 100%)'
       }}
     >
-      <div className="container px-3">
+      <div className="container px-3 px-sm-4" style={{ maxWidth: '920px' }}>
 
-        <div className="row justify-content-center align-items-stretch g-0">
+        <div className="row justify-content-center align-items-stretch g-0 shadow-lg rounded-4 overflow-hidden border bg-white">
 
           {/* Left Brand Panel */}
           <div className="col-lg-5 d-none d-lg-flex">
 
             <div
-              className="w-100 d-flex flex-column justify-content-between p-5"
+              className="w-100 d-flex flex-column justify-content-between p-4 p-xl-5"
               style={{
                 background:
                   'linear-gradient(145deg, #5B21B6 0%, #7C3AED 55%, #8B5CF6 100%)',
-                borderRadius: '24px 0 0 24px',
-                minHeight: '600px',
                 color: '#FFFFFF',
                 position: 'relative',
                 overflow: 'hidden'
@@ -206,24 +206,24 @@ function ForgotPassword() {
               <div
                 style={{
                   position: 'absolute',
-                  width: '240px',
-                  height: '240px',
+                  width: '230px',
+                  height: '230px',
                   borderRadius: '50%',
                   border: '1px solid rgba(255,255,255,0.14)',
-                  right: '-100px',
-                  top: '-80px'
+                  right: '-90px',
+                  top: '-70px'
                 }}
               />
 
               <div
                 style={{
                   position: 'absolute',
-                  width: '170px',
-                  height: '170px',
+                  width: '160px',
+                  height: '160px',
                   borderRadius: '50%',
                   border: '1px solid rgba(255,255,255,0.12)',
-                  left: '-80px',
-                  bottom: '80px'
+                  left: '-70px',
+                  bottom: '70px'
                 }}
               />
 
@@ -233,28 +233,27 @@ function ForgotPassword() {
               >
 
                 {/* Brand */}
-                <div className="d-flex align-items-center gap-2 mb-5">
-
+                <Link to="/" className="d-flex align-items-center gap-2 mb-5 text-decoration-none text-white">
                   <div
-                    className="d-flex align-items-center justify-content-center"
+                    className="d-flex align-items-center justify-content-center p-1 shadow-sm"
                     style={{
-                      width: '40px',
-                      height: '40px',
+                      width: '42px',
+                      height: '42px',
                       borderRadius: '12px',
-                      background:
-                        'rgba(255,255,255,0.16)',
-                      border:
-                        '1px solid rgba(255,255,255,0.18)'
+                      background: '#FFFFFF',
+                      border: '1px solid rgba(255,255,255,0.9)'
                     }}
                   >
-                    <i className="bi bi-stars fs-5"></i>
+                    <Logo variant="icon" size={30} />
                   </div>
 
                   <div>
                     <div
                       className="fw-bold"
                       style={{
-                        fontSize: '1.05rem'
+                        fontSize: '1.05rem',
+                        letterSpacing: '-0.3px',
+                        color: '#FFFFFF'
                       }}
                     >
                       EduAdapt
@@ -263,15 +262,15 @@ function ForgotPassword() {
                     <div
                       style={{
                         fontSize: '0.7rem',
-                        opacity: 0.75,
-                        letterSpacing: '0.8px'
+                        opacity: 0.8,
+                        letterSpacing: '0.8px',
+                        color: 'rgba(255,255,255,0.85)'
                       }}
                     >
                       ADAPTIVE EDUCATION
                     </div>
                   </div>
-
-                </div>
+                </Link>
 
                 {/* Main message */}
                 <div style={{ maxWidth: '390px' }}>
@@ -400,64 +399,36 @@ function ForgotPassword() {
           </div>
 
           {/* Recovery Panel */}
-          <div className="col-lg-5">
+          <div className="col-12 col-lg-7 d-flex align-items-center">
 
-            <div
-              className="h-100"
-              style={{
-                background: '#FFFFFF',
-                border: '1px solid #EAE5F4',
-                borderRadius: '0 24px 24px 0',
-                boxShadow:
-                  '0 18px 50px rgba(39, 20, 70, 0.07)'
-              }}
-            >
+            <div className="w-100 bg-white">
 
-              <div className="p-4 p-md-5">
+              <div className="p-4 p-lg-4 p-xl-5">
 
                 {/* Mobile Brand */}
-                {/* <div className="d-lg-none mb-4">
-
-                  <div className="d-flex align-items-center gap-2">
-
+                <div className="d-lg-none mb-4 pb-2 border-bottom">
+                  <Link to="/" className="d-flex align-items-center gap-2 text-decoration-none">
                     <div
-                      className="d-flex align-items-center justify-content-center"
+                      className="d-flex align-items-center justify-content-center p-1 rounded-3 shadow-sm"
                       style={{
-                        width: '40px',
-                        height: '40px',
-                        borderRadius: '12px',
-                        background: '#F3EEFF',
-                        color: '#6D28D9'
+                        width: '38px',
+                        height: '38px',
+                        background: '#FFFFFF',
+                        border: '1px solid #E4E4E7'
                       }}
                     >
-                      <i className="bi bi-stars fs-5"></i>
+                      <Logo variant="icon" size={28} />
                     </div>
-
                     <div>
-                      <div
-                        className="fw-bold"
-                        style={{
-                          color: '#18181B',
-                          fontSize: '1.05rem'
-                        }}
-                      >
+                      <div className="fw-bold" style={{ color: '#18181B', fontSize: '1rem', letterSpacing: '-0.3px' }}>
                         EduAdapt
                       </div>
-
-                      <div
-                        style={{
-                          color: '#8A8494',
-                          fontSize: '0.68rem',
-                          letterSpacing: '0.7px'
-                        }}
-                      >
+                      <div style={{ color: '#7C3AED', fontSize: '0.66rem', letterSpacing: '0.7px', fontWeight: 600 }}>
                         ADAPTIVE EDUCATION
                       </div>
                     </div>
-
-                  </div>
-
-                </div> */}
+                  </Link>
+                </div>
 
                 {/* Header */}
                 <div className="mb-4">

@@ -1,4 +1,5 @@
 import logoImg from '../../assets/logo.png'
+import logoIconImg from '../../assets/white-background-icon.png'
 
 function Logo({ size = 36, variant = 'full', theme = 'default', className = '' }) {
   // Height calculated from size prop
@@ -9,7 +10,7 @@ function Logo({ size = 36, variant = 'full', theme = 'default', className = '' }
   if (variant === 'icon') {
     return (
       <div
-        className={`d-inline-flex align-items-center justify-content-center overflow-hidden ${className}`}
+        className={`d-inline-flex align-items-center justify-content-center ${className}`}
         style={{
           width: `${height}px`,
           height: `${height}px`,
@@ -17,14 +18,13 @@ function Logo({ size = 36, variant = 'full', theme = 'default', className = '' }
         }}
       >
         <img
-          src={logoImg}
+          src={logoIconImg}
           alt="EduAdapt Icon"
           style={{
             height: `${height}px`,
-            width: 'auto',
-            maxWidth: 'none',
-            objectFit: 'cover',
-            objectPosition: 'left center'
+            width: `${height}px`,
+            objectFit: 'contain',
+            display: 'block'
           }}
         />
       </div>
